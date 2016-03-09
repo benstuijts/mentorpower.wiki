@@ -8,4 +8,4 @@ Daarna commit doen:
 
 Om vervolgens alle files toe te voegen aan de repo:
 
-'git push'
+`git push`
