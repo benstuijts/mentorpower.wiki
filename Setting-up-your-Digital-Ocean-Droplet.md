@@ -32,7 +32,7 @@ flightplan.js
 
     var plan = require('flightplan');
 
-    var appName = 'node-app';
+    var appName = 'mentorpower';
     var username = 'deploy';
     var startFile = 'bin/www';
 
