@@ -9,5 +9,9 @@ Git installeren
 `sudo apt-get install git-all`
 
 Github Repo downloaden
+Kies de juiste directory, er wordt in de directory waarin je het git commando geeft, een directory aangemaakt \mentorpower (repo naam).
 
-`git clone `
+`git clone https://github.com/benstuijts/mentorpower.git`
+
+
+
