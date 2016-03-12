@@ -30,9 +30,9 @@ https://gist.github.com/learncodeacademy/35045e64d2bbe6eb14f9
 
 flightplan.js
 
-var plan = require('flightplan');
+    var plan = require('flightplan');
 
-var appName = 'node-app';
+    var appName = 'node-app';
 var username = 'deploy';
 var startFile = 'bin/www';
 
