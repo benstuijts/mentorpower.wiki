@@ -14,7 +14,8 @@ Create Deploy User
 `sudo adduser deploy sudo`
 `sudo passwd deploy`
 
-Update the new.password
+`gpasswd -a deploy sudo`
+
 
 `exit`
 `ssh deploy@[ip-address]`
