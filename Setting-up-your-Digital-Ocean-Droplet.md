@@ -21,6 +21,9 @@ Update the new.password
 `mkdir .ssh`
 `exit`
 
+Create ssh key on local computer:
+`ssh-keygen -t rsa`
+
 Push your ssh key to authorized_keys on the remote server:
 
 `scp ~/.ssh/id_rsa.pub deploy@[ip-address]:~/.ssh/authorized_keys`
