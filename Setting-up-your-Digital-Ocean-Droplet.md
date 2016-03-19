@@ -1,7 +1,9 @@
 Node.js upgraden naar de laatste versie:
 
 `sudo npm cache clean -f`
+
 `sudo npm install -g n`
+
 `sudo n stable`
 
 Git installeren
@@ -11,8 +13,11 @@ Git installeren
 Create Deploy User
 
 `sudo useradd --create-home -s /bin/bash deploy`
+
 `sudo adduser deploy sudo`
+
 `sudo passwd deploy`
+
 
 `gpasswd -a deploy sudo`
 
