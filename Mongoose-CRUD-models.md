@@ -19,7 +19,16 @@
                 cb(false, count);
             });
         },
-        $create: function() {},
+        $create: function(fields, cb) {
+            var doc = new this();
+            for(var prop in fields) {
+                doc[prop] = fields[prop];
+            }
+            doc.save(function(error, doc){
+                if(error) return cb(true, null);
+                cb(false, doc);
+            });
+        },
         $read: function() {},
         $update: function() {},
         $delete: function() {}
