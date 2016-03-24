@@ -12,6 +12,19 @@
         published: {type: Boolean, default: false}
     });
 
+    articleSchema.statics = {
+        $count: function(cb) {
+            this.count({}, function(error, count){
+                if(error) return cb(true, null);
+                cb(false, count);
+            });
+        },
+        $create: function() {},
+        $read: function() {},
+        $update: function() {},
+        $delete: function() {}
+    };
+
 ### Pattern:
 
     Article.$count(function(error, count){
