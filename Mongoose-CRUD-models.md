@@ -1,4 +1,4 @@
-`const mongoose    = require('mongoose');
+const mongoose    = require('mongoose');
 
 var articleSchema = mongoose.Schema({
     
@@ -12,4 +12,6 @@ var articleSchema = mongoose.Schema({
     views: {type: Number, default: 0},
     published: {type: Boolean, default: false}
     
-});`
+});
+
+
