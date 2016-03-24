@@ -13,12 +13,14 @@
     });
 
     articleSchema.statics = {
+
         $count: function(cb) {
             this.count({}, function(error, count){
                 if(error) return cb(true, null);
                 cb(false, count);
             });
         },
+
         $create: function(fields, cb) {
             var doc = new this();
             for(var prop in fields) {
@@ -29,6 +31,7 @@
                 cb(false, doc);
             });
         },
+
         $read: function() {},
         $update: function() {},
         $delete: function() {}
